@@ -1,0 +1,89 @@
+    .f-c {
+    padding: 15px;
+    border-width: 6px;
+    border-style: solid;
+    border-color: #0967d219;
+}
+
+.bt {
+    background-color: #0967d2;
+    border-radius: 7px;
+    border-width: 0px;
+    color: #ffffff;
+    height: 30px;
+    width: 85px;
+    font-family: "Roboto";
+    font-size: 10px;
+}
+
+.hed-1 {
+    font-family: "Roboto";
+    font-size: 16px;
+    color: #323f4b;
+}
+
+.bg-1 {
+    background-color: #0967d219;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 13px;
+}
+
+.par-1 {
+    font-family: "Roboto";
+    font-size: 12px;
+    color: #707070;
+}
+
+.im {
+    height: 50px;
+    width: 100px;
+    margin: 10px;
+}
+
+.hed-2 {
+    font-family: "Roboto";
+    font-size: 14px;
+    color: #707070;
+    font-weight: 600;
+    margin: 11px;
+}
+
+.bg-2 {
+    background-color: #3ebd93;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.bg-3 {
+    background-color: #e668a7;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.bg-4 {
+    background-color: #a368fc;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.bg-5 {
+    background-color: #e12d3919;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.par-2 {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 12px;
+    font-weight: 500;
+    margin: 5px;
+}
+
+.pa {
+    padding: 7px;
+}
